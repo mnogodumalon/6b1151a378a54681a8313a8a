@@ -1,0 +1,32 @@
+{
+  "pages": {
+    "en": {
+      "Alle Zahlungen sind beglichen": "All payments settled",
+      "Alles bezahlt": "All paid",
+      "Belegt": "Occupied",
+      "Belegung ohne Namen": "Unnamed booking",
+      "Buchung absagen": "Cancel booking",
+      "Buchung bestätigen": "Confirm booking",
+      "Buchung erfassen": "Add booking",
+      "Frei": "Available",
+      "Keine kommenden bestätigten Buchungen": "No upcoming confirmed bookings",
+      "Keine offenen Anfragen": "No open requests",
+      "Keine offenen Anfragen und keine kommenden Buchungen.": "No open requests and no upcoming bookings.",
+      "Keine offenen Anfragen — nächste Buchung: {0}, {1}": "No open requests — next booking: {0}, {1}",
+      "Keine offenen Anfragen. Als Nächstes kommt {0} — {1}.": "No open requests. Next up: {0} — {1}.",
+      "Kommend bestätigt": "Upcoming confirmed",
+      "Kommende bestätigte Buchungen": "Upcoming confirmed bookings",
+      "Neue Anfragen": "New requests",
+      "Neue Anfragen prüfen": "Review new requests",
+      "Noch kein Raum angelegt.": "No room created yet.",
+      "Raum anlegen": "Create room",
+      "Raumanzeige": "Room display",
+      "Raumanzeige öffnen": "Open room display",
+      "Zahlung offen": "Payment pending",
+      "Zahlung offen oder fehlgeschlagen": "Payment pending or failed",
+      "{0} warten auf deine Bestätigung — {1} angefragt.": "{0} awaiting your confirmation — {1} requested.",
+      "✓ Bestätigen": "✓ Confirm"
+    }
+  },
+  "v": 1
+}
