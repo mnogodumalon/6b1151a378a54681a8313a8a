@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconCalendarPlus, IconCircleCheck, IconCalendarX } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/buchung-erfassen', label: { de: 'Buchung erfassen', en: 'Record booking' }, icon: IconCalendarPlus, description: 'Raumbuchung erfassen und Überschneidungen prüfen' },
+  { path: '/intents/buchung-bestaetigen', label: { de: 'Buchung bestätigen', en: 'Confirm booking' }, icon: IconCircleCheck, description: 'Angefragte Buchung prüfen und bestätigen' },
+  { path: '/intents/buchung-absagen', label: { de: 'Buchung absagen', en: 'Cancel booking' }, icon: IconCalendarX, description: 'Buchung absagen und den Zeitraum wieder freigeben' },
   // </custom:intents>
 ];
 
@@ -52,7 +56,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
